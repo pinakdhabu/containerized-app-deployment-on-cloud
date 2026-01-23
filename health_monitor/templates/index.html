@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>System Health Monitor</title>
+</head>
+<body>
+    <h1>System Health Monitor</h1>
+    <p>Server Time: {{ time }}</p>
+    <p>CPU Usage: {{ cpu }}%</p>
+    <p>Memory Usage: {{ ram.percent }}% ({{ "%.2f"|format(ram.used / (1024**3)) }} GB used / {{ "%.2f"|format(ram.total / (1024**3)) }} GB total)</p>
+    <p>Disk Usage: {{ disk.percent }}% ({{ "%.2f"|format(disk.used / (1024**3)) }} GB used / {{ "%.2f"|format(disk.total / (1024**3)) }} GB total)</p>
+</body>
+</html>
