@@ -1,2 +1,7 @@
-logs/
-echomind/
+.pytest_cache/
+venv/
+*.pyc
+__pycache__/
+terraform/.terraform/
+.terraform.lock.hcl
+*.log
